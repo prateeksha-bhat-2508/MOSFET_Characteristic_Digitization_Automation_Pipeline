@@ -1,0 +1,746 @@
+{
+  "OC": {
+    "rect": [
+      224,
+      162,
+      1066,
+      1088
+    ],
+    "x": {
+      "kind": "linear",
+      "coef": [
+        0.007120134273148811,
+        -1.5960466733175571
+      ],
+      "a": 0.007120134273148811,
+      "b": -1.5960466733175571,
+      "n": 7,
+      "points": [
+        [
+          224.0,
+          0.0
+        ],
+        [
+          365.0,
+          1.0
+        ],
+        [
+          504.5,
+          2.0
+        ],
+        [
+          646.0,
+          3.0
+        ],
+        [
+          785.5,
+          4.0
+        ],
+        [
+          927.0,
+          5.0
+        ],
+        [
+          1066.5,
+          6.0
+        ]
+      ],
+      "endpoint_points": [],
+      "rejected": 0,
+      "observed_pixel_range": [
+        224.0,
+        1066.5
+      ],
+      "observed_value_range": [
+        0.0,
+        6.0
+      ],
+      "pixel_error": 0.6064208518754413,
+      "fit_error": 0.0007202147884506428,
+      "span_px": 842,
+      "tolerance_px": 3.368,
+      "status": "PASS",
+      "scale_status": "PASS",
+      "tick_evidence": [
+        {
+          "value": 0.0,
+          "raw_text": "0",
+          "confidence": 100,
+          "bbox": [
+            210,
+            1114,
+            27,
+            34
+          ],
+          "label_center": 223.5,
+          "pixel": 224.0,
+          "label_to_tick_error_px": 0.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 1.0,
+          "raw_text": "1",
+          "confidence": 100,
+          "bbox": [
+            353,
+            1115,
+            19,
+            33
+          ],
+          "label_center": 362.5,
+          "pixel": 365.0,
+          "label_to_tick_error_px": 2.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 2.0,
+          "raw_text": "2",
+          "confidence": 100,
+          "bbox": [
+            493,
+            1114,
+            27,
+            34
+          ],
+          "label_center": 506.5,
+          "pixel": 504.5,
+          "label_to_tick_error_px": 2.0,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 3.0,
+          "raw_text": "3",
+          "confidence": 100,
+          "bbox": [
+            632,
+            1114,
+            27,
+            34
+          ],
+          "label_center": 645.5,
+          "pixel": 646.0,
+          "label_to_tick_error_px": 0.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 4.0,
+          "raw_text": "4",
+          "confidence": 100,
+          "bbox": [
+            774,
+            1114,
+            28,
+            34
+          ],
+          "label_center": 788.0,
+          "pixel": 785.5,
+          "label_to_tick_error_px": 2.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 5.0,
+          "raw_text": "5",
+          "confidence": 100,
+          "bbox": [
+            914,
+            1114,
+            26,
+            34
+          ],
+          "label_center": 927.0,
+          "pixel": 927.0,
+          "label_to_tick_error_px": 0.0,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 6.0,
+          "raw_text": "6",
+          "confidence": 100,
+          "bbox": [
+            1053,
+            1114,
+            28,
+            34
+          ],
+          "label_center": 1067.0,
+          "pixel": 1066.5,
+          "label_to_tick_error_px": 0.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        }
+      ]
+    },
+    "y": {
+      "kind": "linear",
+      "coef": [
+        -0.12947949882987314,
+        140.95243237556284
+      ],
+      "a": -0.12947949882987314,
+      "b": 140.95243237556284,
+      "n": 7,
+      "points": [
+        [
+          161.5,
+          120.0
+        ],
+        [
+          316.5,
+          100.0
+        ],
+        [
+          471.5,
+          80.0
+        ],
+        [
+          624.5,
+          60.0
+        ],
+        [
+          779.5,
+          40.0
+        ],
+        [
+          934.5,
+          20.0
+        ],
+        [
+          1088.5,
+          0.0
+        ]
+      ],
+      "endpoint_points": [],
+      "rejected": 0,
+      "observed_pixel_range": [
+        161.5,
+        1088.5
+      ],
+      "observed_value_range": [
+        0.0,
+        120.0
+      ],
+      "pixel_error": 0.750322047894258,
+      "fit_error": 0.0008102829890866718,
+      "span_px": 926,
+      "tolerance_px": 3.704,
+      "status": "PASS",
+      "scale_status": "PASS",
+      "tick_evidence": [
+        {
+          "value": 120.0,
+          "raw_text": "120",
+          "confidence": 100,
+          "bbox": [
+            133,
+            147,
+            69,
+            34
+          ],
+          "label_center": 164.0,
+          "pixel": 161.5,
+          "label_to_tick_error_px": 2.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 100.0,
+          "raw_text": "100.",
+          "confidence": 100,
+          "bbox": [
+            133,
+            302,
+            69,
+            34
+          ],
+          "label_center": 319.0,
+          "pixel": 316.5,
+          "label_to_tick_error_px": 2.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 80.0,
+          "raw_text": "80",
+          "confidence": 100,
+          "bbox": [
+            156,
+            457,
+            47,
+            34
+          ],
+          "label_center": 474.0,
+          "pixel": 471.5,
+          "label_to_tick_error_px": 2.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 60.0,
+          "raw_text": "60",
+          "confidence": 100,
+          "bbox": [
+            154,
+            610,
+            48,
+            34
+          ],
+          "label_center": 627.0,
+          "pixel": 624.5,
+          "label_to_tick_error_px": 2.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 40.0,
+          "raw_text": "40",
+          "confidence": 100,
+          "bbox": [
+            156,
+            765,
+            48,
+            34
+          ],
+          "label_center": 782.0,
+          "pixel": 779.5,
+          "label_to_tick_error_px": 2.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 20.0,
+          "raw_text": "20.",
+          "confidence": 100,
+          "bbox": [
+            156,
+            921,
+            48,
+            33
+          ],
+          "label_center": 937.5,
+          "pixel": 934.5,
+          "label_to_tick_error_px": 3.0,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 0.0,
+          "raw_text": "0",
+          "confidence": 100,
+          "bbox": [
+            176,
+            1073,
+            27,
+            34
+          ],
+          "label_center": 1090.0,
+          "pixel": 1088.5,
+          "label_to_tick_error_px": 1.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        }
+      ]
+    }
+  },
+  "TC": {
+    "rect": [
+      206,
+      162,
+      1050,
+      1090
+    ],
+    "x": {
+      "kind": "linear",
+      "coef": [
+        0.016599924870482053,
+        -3.4311703081143223
+      ],
+      "a": 0.016599924870482053,
+      "b": -3.4311703081143223,
+      "n": 7,
+      "points": [
+        [
+          206.5,
+          0.0
+        ],
+        [
+          328.0,
+          2.0
+        ],
+        [
+          447.5,
+          4.0
+        ],
+        [
+          568.5,
+          6.0
+        ],
+        [
+          687.0,
+          8.0
+        ],
+        [
+          809.5,
+          10.0
+        ],
+        [
+          1050.5,
+          14.0
+        ]
+      ],
+      "endpoint_points": [],
+      "rejected": 0,
+      "observed_pixel_range": [
+        206.5,
+        1050.5
+      ],
+      "observed_value_range": [
+        0.0,
+        14.0
+      ],
+      "pixel_error": 1.627833999490008,
+      "fit_error": 0.0019287132695379242,
+      "span_px": 844,
+      "tolerance_px": 3.376,
+      "status": "PASS",
+      "scale_status": "PASS",
+      "tick_evidence": [
+        {
+          "value": 0.0,
+          "raw_text": "0",
+          "confidence": 100,
+          "bbox": [
+            193,
+            1114,
+            27,
+            34
+          ],
+          "label_center": 206.5,
+          "pixel": 206.5,
+          "label_to_tick_error_px": 0.0,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 2.0,
+          "raw_text": "2",
+          "confidence": 100,
+          "bbox": [
+            314,
+            1114,
+            27,
+            34
+          ],
+          "label_center": 327.5,
+          "pixel": 328.0,
+          "label_to_tick_error_px": 0.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 4.0,
+          "raw_text": "4",
+          "confidence": 100,
+          "bbox": [
+            435,
+            1114,
+            29,
+            34
+          ],
+          "label_center": 449.5,
+          "pixel": 447.5,
+          "label_to_tick_error_px": 2.0,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 6.0,
+          "raw_text": "6",
+          "confidence": 100,
+          "bbox": [
+            555,
+            1114,
+            28,
+            34
+          ],
+          "label_center": 569.0,
+          "pixel": 568.5,
+          "label_to_tick_error_px": 0.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 8.0,
+          "raw_text": "8",
+          "confidence": 100,
+          "bbox": [
+            676,
+            1114,
+            27,
+            34
+          ],
+          "label_center": 689.5,
+          "pixel": 687.0,
+          "label_to_tick_error_px": 2.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 10.0,
+          "raw_text": "10",
+          "confidence": 100,
+          "bbox": [
+            786,
+            1114,
+            46,
+            34
+          ],
+          "label_center": 809.0,
+          "pixel": 809.5,
+          "label_to_tick_error_px": 0.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 14.0,
+          "raw_text": "14",
+          "confidence": 100,
+          "bbox": [
+            1027,
+            1114,
+            47,
+            34
+          ],
+          "label_center": 1050.5,
+          "pixel": 1050.5,
+          "label_to_tick_error_px": 0.0,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        }
+      ]
+    },
+    "y": {
+      "kind": "linear",
+      "coef": [
+        -0.08613214904719553,
+        93.83259315449718
+      ],
+      "a": -0.08613214904719553,
+      "b": 93.83259315449718,
+      "n": 5,
+      "points": [
+        [
+          161.5,
+          80.0
+        ],
+        [
+          392.0,
+          60.0
+        ],
+        [
+          624.0,
+          40.0
+        ],
+        [
+          858.0,
+          20.0
+        ],
+        [
+          1089.5,
+          0.0
+        ]
+      ],
+      "endpoint_points": [],
+      "rejected": 0,
+      "observed_pixel_range": [
+        161.5,
+        1089.5
+      ],
+      "observed_value_range": [
+        0.0,
+        80.0
+      ],
+      "pixel_error": 0.9999999999996589,
+      "fit_error": 0.0010775862068961842,
+      "span_px": 928,
+      "tolerance_px": 3.712,
+      "status": "PASS",
+      "scale_status": "PASS",
+      "tick_evidence": [
+        {
+          "value": 80.0,
+          "raw_text": "80",
+          "confidence": 100,
+          "bbox": [
+            139,
+            147,
+            47,
+            34
+          ],
+          "label_center": 164.0,
+          "pixel": 161.5,
+          "label_to_tick_error_px": 2.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 60.0,
+          "raw_text": "60",
+          "confidence": 100,
+          "bbox": [
+            137,
+            379,
+            47,
+            34
+          ],
+          "label_center": 396.0,
+          "pixel": 392.0,
+          "label_to_tick_error_px": 4.0,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 40.0,
+          "raw_text": "40",
+          "confidence": 100,
+          "bbox": [
+            136,
+            610,
+            48,
+            34
+          ],
+          "label_center": 627.0,
+          "pixel": 624.0,
+          "label_to_tick_error_px": 3.0,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 20.0,
+          "raw_text": "20",
+          "confidence": 100,
+          "bbox": [
+            139,
+            842,
+            48,
+            34
+          ],
+          "label_center": 859.0,
+          "pixel": 858.0,
+          "label_to_tick_error_px": 1.0,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 0.0,
+          "raw_text": "0",
+          "confidence": 100,
+          "bbox": [
+            159,
+            1073,
+            27,
+            34
+          ],
+          "label_center": 1090.0,
+          "pixel": 1089.5,
+          "label_to_tick_error_px": 0.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        }
+      ]
+    }
+  },
+  "Ciss": {
+    "rect": [
+      208,
+      166,
+      1048,
+      1090
+    ],
+    "x": {
+      "kind": "linear",
+      "coef": [
+        0.7142852587466458,
+        -148.03542854883358
+      ],
+      "a": 0.7142852587466458,
+      "b": -148.03542854883358,
+      "n": 4,
+      "points": [
+        [
+          207.5,
+          0.0
+        ],
+        [
+          487.0,
+          200.0
+        ],
+        [
+          767.0,
+          400.0
+        ],
+        [
+          1047.5,
+          600.0
+        ]
+      ],
+      "endpoint_points": [],
+      "rejected": 0,
+      "observed_pixel_range": [
+        207.5,
+        1047.5
+      ],
+      "observed_value_range": [
+        0.0,
+        600.0
+      ],
+      "pixel_error": 0.2502678571431147,
+      "fit_error": 0.0002979379251703747,
+      "span_px": 840,
+      "tolerance_px": 3.36,
+      "status": "PASS",
+      "scale_status": "PASS",
+      "tick_evidence": [
+        {
+          "value": 0.0,
+          "raw_text": "0",
+          "confidence": 100,
+          "bbox": [
+            194,
+            1114,
+            26,
+            34
+          ],
+          "label_center": 207.0,
+          "pixel": 207.5,
+          "label_to_tick_error_px": 0.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 200.0,
+          "raw_text": "200",
+          "confidence": 100,
+          "bbox": [
+            453,
+            1114,
+            71,
+            34
+          ],
+          "label_center": 488.5,
+          "pixel": 487.0,
+          "label_to_tick_error_px": 1.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 400.0,
+          "raw_text": "400",
+          "confidence": 100,
+          "bbox": [
+            731,
+            1114,
+            71,
+            34
+          ],
+          "label_center": 766.5,
+          "pixel": 767.0,
+          "label_to_tick_error_px": 0.5,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        },
+        {
+          "value": 600.0,
+          "raw_text": "600",
+          "confidence": 100,
+          "bbox": [
+            1011,
+            1114,
+            67,
+            34
+          ],
+          "label_center": 1044.5,
+          "pixel": 1047.5,
+          "label_to_tick_error_px": 3.0,
+          "reason": "OCR value associated with an independently detected tick or grid line."
+        }
+      ]
+    }
+  }
+}

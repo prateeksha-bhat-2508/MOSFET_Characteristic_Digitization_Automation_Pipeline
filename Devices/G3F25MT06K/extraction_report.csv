@@ -1,0 +1,4 @@
+graph,status,page,caption,file
+OC,ok,4,Fig 1: Typical Output Characteristics (T j = 25°C),Devices/G3F25MT06K/G3F25MT06K_OC_25C.jpg
+TC,"temperature not in title, please check",5,Fig 5: Typical Transfer Characteristics (V DS = 10 V),Devices/G3F25MT06K/G3F25MT06K_TC_25C.jpg
+Ciss,"temperature not in title, please check",6,Fig 12: Typical Capacitance v/s Drain-Source Voltage,Devices/G3F25MT06K/G3F25MT06K_Ciss_25C.jpg
